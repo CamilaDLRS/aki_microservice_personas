@@ -1,5 +1,7 @@
 # AKI! Microservice A - Personas
 
+> **In English:** Microservice of AKI!, an attendance platform built by a team of 4 at PUCPR. It manages students, teachers and classes (enrollments and devices), with login and an admin batch sync endpoint. I built all of the project's microservices and Azure Functions. The rest of this README is in Portuguese.
+
 Gerenciamento de Pessoas (Students, Teachers, Classes) e relações (matrículas, dispositivos) com fluxo de login e sincronização administrativa em lote.
 
 ## 👥 Autores
